@@ -1,58 +1,174 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0MzdhNWRjYi0wMDZmLTRiNzEtOTMwYS1jZTYyYzRiNjE4YTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMK8aGR3eN0JR/e7H7Giia0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyYmFiOGY5ZS1mNjBmLTRhZDYtOTg5Ny05MjhkN2NiMzMxMDdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo8vFNTwPjLxIp1asRZibbrwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggB5jPTlFVkLklEfM+4kBHgE0Bs6RwOfp2K9U6vkvy0dOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHpP54cLRtHPdCsGsmKWQtQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCBs0Y8r+e3KmfiFbOWuVPKmbK5UcMX7JUxF9uNIP6y73WRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBjAZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQzN2E1ZGNiLTAwNmYtNGI3MS05MzBhLWNlNjJjNGI2MThhMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQzYjJmMWQyLWNhZTktNDRlMi05MTdjLTBlYTZiZWI5ZTExNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAHmM9OUVWQuSUR8z7iQEeATQGzpHA5+nYr1Tq+S/LR06JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggQ1wbGBXiyvpVPcknhhQWN8EJ0B8X7dzuAe9hsq9WGG2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggDAvR4P3Ni/qRKFqKWBnT2OdgK0LmJdFgWlnV90d+QLZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHJTooMJErcv4U/mmKC1c5rRWkrGDdca7LbSHcVQ7uxTwCmhSpz2YbqMoLGuGR4Mc2147uCEpy13I62lHxqjeP4=</c2pa:manifest></metadata>
-  <title id="title">Aymene Boudali — Software Developer</title>
-  <desc id="desc">Dark header with a soft green glow and gentle animated waves. Aymene Boudali, AI, machine learning and software development.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Aymene Boudali — AI · Machine Learning · Software</title>
+  <desc id="desc">Dark cinematic header with slow drifting light, fine grain, and muted emerald typography.</desc>
+
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#050810"/>
-      <stop offset="100%" stop-color="#06161a"/>
+    <!-- ===== Base background ===== -->
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#020304"/>
+      <stop offset="55%"  stop-color="#050708"/>
+      <stop offset="100%" stop-color="#030405"/>
     </linearGradient>
-    <linearGradient id="wave1" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#00f5a0" stop-opacity=".35"/>
-      <stop offset="100%" stop-color="#00f5a0" stop-opacity=".02"/>
-    </linearGradient>
-    <linearGradient id="wave2" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#00f5a0" stop-opacity=".18"/>
-      <stop offset="100%" stop-color="#00f5a0" stop-opacity=".02"/>
-    </linearGradient>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00f5a0" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00f5a0"/>
-      <stop offset="100%" stop-color="#00f5a0" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0%" stop-color="#00f5a0" stop-opacity=".22"/>
-      <stop offset="100%" stop-color="#00f5a0" stop-opacity="0"/>
+
+    <!-- ===== Single slow light source ===== -->
+    <radialGradient id="keyLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#0e2a24" stop-opacity=".9"/>
+      <stop offset="35%"  stop-color="#0a1d1a" stop-opacity=".5"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="clip"><rect width="1200" height="240" rx="18"/></clipPath>
+
+    <!-- ===== Cool rim light (very subtle) ===== -->
+    <radialGradient id="rimLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#0a1a2a" stop-opacity=".6"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- ===== Accent (muted emerald) ===== -->
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#1f6b5a" stop-opacity="0"/>
+      <stop offset="30%"  stop-color="#2fa383" stop-opacity=".8"/>
+      <stop offset="50%"  stop-color="#4fd1a5" stop-opacity="1"/>
+      <stop offset="70%"  stop-color="#2fa383" stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#1f6b5a" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- ===== Faint text shimmer ===== -->
+    <linearGradient id="shimmer" x1="-100%" y1="0" x2="100%" y2="0">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="48%"  stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="#d6fff0" stop-opacity=".75"/>
+      <stop offset="52%"  stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;100%" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%"  dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- ===== Glass card ===== -->
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity=".035"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity=".008"/>
+    </linearGradient>
+    <linearGradient id="glassEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#2fa383" stop-opacity=".35"/>
+      <stop offset="50%"  stop-color="#ffffff" stop-opacity=".05"/>
+      <stop offset="100%" stop-color="#2fa383" stop-opacity=".35"/>
+    </linearGradient>
+
+    <!-- ===== Subtle grid ===== -->
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#0f3b33" stroke-opacity=".35" stroke-width="1"/>
+    </pattern>
+
+    <!-- ===== Film grain ===== -->
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.04"/></feComponentTransfer>
+    </filter>
+
+    <!-- ===== Soft text glow ===== -->
+    <filter id="softGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- ===== Clip ===== -->
+    <clipPath id="clip"><rect width="1200" height="300" rx="20"/></clipPath>
+    <clipPath id="nameClip">
+      <text x="600" y="152" text-anchor="middle"
+        font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="62" font-weight="700"
+        letter-spacing="-1.5">Aymene Boudali</text>
+    </clipPath>
   </defs>
 
   <g clip-path="url(#clip)">
-    <rect width="1200" height="240" fill="url(#bg)"/>
+    <!-- ===== Background ===== -->
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)" opacity=".5"/>
 
-    <!-- soft glow -->
-    <ellipse cx="600" cy="70" rx="420" ry="130" fill="url(#glow)">
-      <animate attributeName="rx" values="420;480;420" dur="10s" repeatCount="indefinite"/>
+    <!-- ===== Slow key light (breathing) ===== -->
+    <ellipse cx="600" cy="120" rx="520" ry="200" fill="url(#keyLight)">
+      <animate attributeName="rx" values="520;600;520" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".9;.65;.9" dur="18s" repeatCount="indefinite"/>
     </ellipse>
 
-    <!-- waves (kept below the text) -->
-    <path fill="url(#wave2)" d="M0 204 C300 184 500 224 800 202 S1100 190 1200 200 L1200 240 L0 240 Z">
-      <animate attributeName="d" dur="11s" repeatCount="indefinite" values="
-        M0 204 C300 184 500 224 800 202 S1100 190 1200 200 L1200 240 L0 240 Z;
-        M0 198 C300 220 500 188 800 206 S1100 220 1200 202 L1200 240 L0 240 Z;
-        M0 204 C300 184 500 224 800 202 S1100 190 1200 200 L1200 240 L0 240 Z"/>
-    </path>
-    <path fill="url(#wave1)" d="M0 216 C250 200 450 232 700 214 S1050 204 1200 214 L1200 240 L0 240 Z">
-      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
-        M0 216 C250 200 450 232 700 214 S1050 204 1200 214 L1200 240 L0 240 Z;
-        M0 212 C250 230 450 204 700 218 S1050 230 1200 212 L1200 240 L0 240 Z;
-        M0 216 C250 200 450 232 700 214 S1050 204 1200 214 L1200 240 L0 240 Z"/>
+    <!-- ===== Cool rim light, bottom right ===== -->
+    <ellipse cx="1000" cy="260" rx="360" ry="160" fill="url(#rimLight)">
+      <animate attributeName="cx" values="1000;940;1000" dur="24s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- ===== Slow drifting wave (single, faint) ===== -->
+    <path fill="#0f3b33" fill-opacity=".28">
+      <animate attributeName="d" dur="26s" repeatCount="indefinite" values="
+        M0 250 C300 230 500 270 800 250 S1100 235 1200 250 L1200 300 L0 300 Z;
+        M0 242 C300 268 500 232 800 258 S1100 272 1200 246 L1200 300 L0 300 Z;
+        M0 250 C300 230 500 270 800 250 S1100 235 1200 250 L1200 300 L0 300 Z"/>
     </path>
 
-    <!-- text -->
-    <g font-family="Inter, 'Segoe UI', Arial, sans-serif" text-anchor="middle">
-      <text x="600" y="108" fill="#ffffff" font-size="52" font-weight="700" letter-spacing="-1">Aymene Boudali</text>
-      <rect x="500" y="126" width="200" height="2" fill="url(#rule)"/>
-      <text x="600" y="160" fill="#bff5e0" font-size="16" font-weight="500" letter-spacing="3">AI  ·  MACHINE LEARNING  ·  SOFTWARE</text>
+    <!-- ===== Sparse particles (dim) ===== -->
+    <g fill="#4fd1a5">
+      <circle cx="180" cy="70"  r="0.9" opacity=".35">
+        <animate attributeName="cy" values="70;58;70" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".35;.08;.35" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="340" cy="230" r="0.7" opacity=".25">
+        <animate attributeName="cy" values="230;216;230" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="760" cy="60"  r="0.8" opacity=".3">
+        <animate attributeName="cy" values="60;48;60" dur="11s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".3;.05;.3" dur="11s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1040" cy="210" r="1.0" opacity=".28">
+        <animate attributeName="cy" values="210;196;210" dur="13s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="900" cy="90"  r="0.6" opacity=".22">
+        <animate attributeName="cx" values="900;888;900" dur="15s" repeatCount="indefinite"/>
+      </circle>
     </g>
+
+    <!-- ===== Glass card ===== -->
+    <rect x="220" y="48" width="760" height="204" rx="22"
+          fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1"/>
+    <!-- Top edge highlight -->
+    <rect x="260" y="48" width="680" height="1" fill="#ffffff" opacity=".12"/>
+
+    <!-- ===== Name ===== -->
+    <g filter="url(#softGlow)">
+      <text x="600" y="152" text-anchor="middle"
+        font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="62" font-weight="700" letter-spacing="-1.5" fill="#e8f5ef">
+        Aymene Boudali
+      </text>
+    </g>
+    <!-- Shimmer sweep -->
+    <g clip-path="url(#nameClip)">
+      <rect x="0" y="100" width="1200" height="70" fill="url(#shimmer)"/>
+    </g>
+
+    <!-- ===== Divider ===== -->
+    <rect x="430" y="178" width="340" height="1.5" rx="1" fill="url(#accent)">
+      <animate attributeName="width" values="340;400;340" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x"     values="430;400;430" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- ===== Subtitle (muted, understated) ===== -->
+    <text x="600" y="212" text-anchor="middle"
+      font-family="Inter,'Segoe UI',Arial,sans-serif"
+      font-size="12" font-weight="500" letter-spacing="4" fill="#7a9b90">
+      AI&nbsp;&nbsp;·&nbsp;&nbsp;MACHINE LEARNING&nbsp;&nbsp;·&nbsp;&nbsp;SOFTWARE
+    </text>
+
+    <!-- ===== Grain ===== -->
+    <rect width="1200" height="300" filter="url(#grain)" opacity=".55"/>
+
+    <!-- ===== Vignette ===== -->
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity=".7"/>
+    </radialGradient>
+    <rect width="1200" height="300" fill="url(#vig)"/>
   </g>
 </svg>
